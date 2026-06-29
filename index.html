@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal — Currency Converter</title>
+<style>
+  :root{--pink:#D96D8F;--pink-deep:#A24968;--ink:#4A2D36;--muted:#7d6b71;--line:#f0dbe2;}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Hiragino Sans",Arial,sans-serif;
+    color:var(--ink);line-height:1.6;text-align:center;
+    background:linear-gradient(180deg,#CDEAFB 0%,#EAF3FB 42%,#FFEFF4 100%);
+    background-attachment:fixed;min-height:100vh;
+    display:flex;align-items:center;justify-content:center;padding:24px;
+  }
+  .wrap{max-width:460px}
+  .badge{font-size:64px;line-height:1}
+  h1{font-size:30px;font-weight:800;margin:14px 0 6px}
+  .tag{color:var(--muted);font-size:16px;margin:0 0 30px}
+  .links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{
+    display:inline-block;background:#fff;border:1px solid var(--line);
+    border-radius:16px;padding:14px 26px;font-weight:700;color:var(--pink-deep);
+    text-decoration:none;box-shadow:0 8px 24px rgba(180,120,140,.12);
+  }
+  .btn.primary{background:var(--pink);color:#fff;border-color:var(--pink)}
+  .btn:hover{transform:translateY(-1px)}
+  .foot{color:var(--muted);font-size:13px;margin-top:34px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">🌸</div>
+    <h1>Petal</h1>
+    <p class="tag">Scan a foreign price tag, see it in your own money — fully offline.</p>
+    <div class="links">
+      <a class="btn primary" href="./support/">Support</a>
+      <a class="btn" href="./privacy/">Privacy Policy</a>
+    </div>
+    <p class="foot">© 2026 Ka Ming Chan</p>
+  </div>
+</body>
+</html>
